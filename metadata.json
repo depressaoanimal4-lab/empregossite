@@ -1,0 +1,6 @@
+{
+  "name": "Emprega Nova Hartz",
+  "description": "Plataforma regional de empregos conectando trabalhadores e empresas de Nova Hartz - RS e região.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
